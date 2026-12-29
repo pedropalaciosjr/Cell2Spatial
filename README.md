@@ -54,7 +54,7 @@ sc.obj <- system.file("data", "Kindney_SC.RDS", package = "Cell2Spatial") %>% re
 
 ## 4. Assign single cells to spatial spots for reconstructing tissue architectures
 ```r
-sce <- runCell2Spatial(sp.obj, sc.obj, cell.type.column = "mainCtype", resolution = 0.8, fix.cells.in.spot = 10)
+sce <- runCell2Spatial(sp.obj, sc.obj, cell.type.column = "mainCtype", resolution = 0.8, max.cells.in.spot = 10)
 
 ```
 - **Cell Data Configuration:** For low-resolution ST data, set `max.cells.in.spot` to estimate cell count per spot, or use `fix.cells.in.spot` to observe cell type distribution more clearly.
